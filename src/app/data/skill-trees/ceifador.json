@@ -1,0 +1,944 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "shadow_bolt",
+      "name": "Toque Sombrio",
+      "description": "Dispara um raio de sombra que atravessa os inimigos e os amaldiçoa.",
+      "icon": "shadow_bolt.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#b06cff",
+      "facts": [
+        "Morte",
+        "5 de mana",
+        "0,6 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Estilhaços Sombrios",
+          "icon": "path_split.png",
+          "effects": [
+            "5 estilhaços",
+            "50% do dano por estilhaço"
+          ],
+          "description": "No primeiro acerto, se parte em estilhaços em leque.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ricochete Sombrio",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marca da Morte",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Retorno das Sombras",
+          "icon": "path_returning.png",
+          "effects": [
+            "50% do dano na volta"
+          ],
+          "description": "No fim do caminho, volta até você e fere de novo quem estiver no trajeto.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano na volta"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weakness_curse",
+      "name": "Maldição da Fraqueza",
+      "description": "Uma onda sombria fere e amaldiçoa todos ao redor: eles recebem mais dano.",
+      "icon": "weakness_curse.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "shadow_bolt",
+      "color": "#b06cff",
+      "facts": [
+        "Morte",
+        "14 de mana",
+        "5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Maldição Ecoante",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "40% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Maldição Distante",
+          "icon": "path_targeted.png",
+          "effects": [
+            "+10% de área",
+            "+20% de dano"
+          ],
+          "description": "Acontece onde você mira, e não ao seu redor.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Abraço do Vazio",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pavor",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dark_heart",
+      "name": "Coração Sombrio",
+      "description": "Suas magias de morte ferem mais e amaldiçoam com mais força.",
+      "icon": "dark_heart.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "shadow_bolt",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Morte: +1,5%",
+        "Maldição: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "shadow_step",
+      "name": "Passo Sombrio",
+      "description": "Salta pelas sombras e solta uma explosão sombria onde aparece.",
+      "icon": "shadow_step.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "weakness_curse",
+      "color": "#b06cff",
+      "facts": [
+        "Morte",
+        "10 de mana",
+        "3 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Passo Duplo",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "50% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Explosão de Sombras",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "8 projéteis",
+            "50% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Véu Sombrio",
+          "icon": "path_ward.png",
+          "effects": [
+            "25% de dano recebido a menos"
+          ],
+          "description": "Depois de usar, você recebe menos dano por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rastro Maldito",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harvest",
+      "name": "Colheita",
+      "description": "Ceifa em arco à frente, com dano alto em quem estiver perto.",
+      "icon": "harvest.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "shadow_bolt",
+      "color": "#b06cff",
+      "facts": [
+        "Morte",
+        "12 de mana",
+        "1,8 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Corte Preciso",
+          "icon": "path_focused.png",
+          "effects": [
+            "+60% de área",
+            "+40% de dano"
+          ],
+          "description": "Golpe estreito e longo, com muito mais dano.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Golpe Certeiro",
+              "icon": "augment_critical.png",
+              "effects": [
+                "+10% de dano crítico"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Colheita Total",
+          "icon": "path_full_circle.png",
+          "effects": [
+            "-10% de dano"
+          ],
+          "description": "Acerta tudo ao seu redor, em círculo completo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ceifa Explosiva",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "25% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Marca do Ceifador",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soul_siphon",
+      "name": "Sifão de Almas",
+      "description": "Cada alma ceifada fortalece o corpo.",
+      "icon": "soul_siphon.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "dark_heart",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Vida máxima: +8",
+        "Vida por abate: +1"
+      ],
+      "paths": []
+    },
+    {
+      "id": "soul_rain",
+      "name": "Chuva de Almas",
+      "description": "Almas caem do céu sobre a área escolhida.",
+      "icon": "soul_rain.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 14,
+      "requiredSkillId": "harvest",
+      "color": "#b06cff",
+      "facts": [
+        "Morte",
+        "26 de mana",
+        "7 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Alma Colossal",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Almas Errantes",
+          "icon": "path_bouncing_impact.png",
+          "effects": [
+            "1 quique",
+            "60% do dano por quique"
+          ],
+          "description": "Cada impacto quica para outro inimigo e explode de novo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Quique Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 quique"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por quique"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escolta de Almas",
+          "icon": "path_around_caster.png",
+          "effects": [
+            "+80% de duração",
+            "+2 impactos"
+          ],
+          "description": "Cai ao seu redor e acompanha você.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 impacto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chuva Maldita",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reaper_mastery",
+      "name": "Ceifador",
+      "description": "Mestria do Ceifador. Mais dano de morte e golpes críticos mais fortes.",
+      "icon": "reaper_mastery.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 20,
+      "requiredSkillId": "soul_siphon",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Morte: +2%",
+        "Dano crítico: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "void_orb",
+      "name": "Abismo",
+      "description": "Uma esfera de vazio avança devagar, fere tudo por perto e explode no fim.",
+      "icon": "void_orb.png",
+      "column": 1,
+      "row": 4,
+      "requiredLevel": 22,
+      "requiredSkillId": "soul_rain",
+      "color": "#b06cff",
+      "facts": [
+        "Morte",
+        "45 de mana",
+        "14 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Vórtice",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Olhos do Vazio",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "3 disparos por pulso",
+            "50% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Orbe Fiel",
+          "icon": "path_companion.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Acompanha você por onde for.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Orbe Faminto",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

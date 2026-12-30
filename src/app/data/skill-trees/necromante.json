@@ -1,0 +1,1003 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "plague_dart",
+      "name": "Dardo Pestilento",
+      "description": "Dispara um dardo de veneno que atravessa os inimigos e acumula doses.",
+      "icon": "plague_dart.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "5 de mana",
+        "0,6 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Dardos Partidos",
+          "icon": "path_split.png",
+          "effects": [
+            "5 estilhaços",
+            "50% do dano por estilhaço"
+          ],
+          "description": "No primeiro acerto, se parte em estilhaços em leque.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dardo Saltitante",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Poça de Peste",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "6 pulsos de fogo no chão",
+            "7% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Leque de Dardos",
+          "icon": "path_barrage.png",
+          "effects": [
+            "+2 projéteis",
+            "-25% de dano"
+          ],
+          "description": "Dispara mais projéteis em leque, cada um um pouco mais fraco.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raise_skeletons",
+      "name": "Erguer Esqueletos",
+      "description": "Ergue quatro esqueletos que caçam os inimigos, envenenam o que atacam e apanham no seu lugar. Arqueiros e magos da árvore ou dos itens vêm junto. Usar de novo troca todos.",
+      "icon": "raise_skeletons.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "plague_dart",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "24 de mana",
+        "10 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Horda",
+          "icon": "augment_count.png",
+          "effects": [
+            "+2 esqueletos",
+            "-30% de dano"
+          ],
+          "description": "Invoca mais esqueletos, cada um um pouco mais fraco.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 esqueleto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fúria Óssea",
+          "icon": "augment_cooldown.png",
+          "effects": [
+            "50% de velocidade de ataque dos esqueletos"
+          ],
+          "description": "Os esqueletos atacam muito mais rápido.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% de velocidade de ataque dos esqueletos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ossos Explosivos",
+          "icon": "path_cluster.png",
+          "effects": [
+            "150% do dano na explosão de cada esqueleto"
+          ],
+          "description": "Quando somem, os esqueletos explodem.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 esqueleto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% do dano na explosão de cada esqueleto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Garras Malditas",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toxic_heart",
+      "name": "Sangue Pútrido",
+      "description": "Seu veneno fere mais e acumula com mais força.",
+      "icon": "toxic_heart.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "plague_dart",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Veneno: +1,5%",
+        "Intoxicação: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "bone_archers",
+      "name": "Arqueiros Sepulcrais",
+      "description": "Erguer Esqueletos também ergue arqueiros, que atiram de longe. Um a mais por ponto.",
+      "icon": "bone_archers.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "raise_skeletons",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Arqueiros invocados: +1"
+      ],
+      "paths": []
+    },
+    {
+      "id": "eternal_pact",
+      "name": "Pacto Eterno",
+      "description": "Suas invocações ficam até morrer e acompanham você de um mapa para o outro. Cada ponto dá mais vida a elas.",
+      "icon": "eternal_pact.png",
+      "column": 0,
+      "row": 3,
+      "requiredLevel": 18,
+      "requiredSkillId": "bone_archers",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Invocações sem limite de tempo",
+        "Vida das invocações: +10%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "plague_cloud",
+      "name": "Nuvem Pestilenta",
+      "description": "Deixa uma nuvem de veneno no chão que fere quem passar.",
+      "icon": "plague_cloud.png",
+      "column": 0,
+      "row": 4,
+      "requiredLevel": 10,
+      "requiredSkillId": "plague",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "14 de mana",
+        "4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Explosão Final",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nuvem Caçadora",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Névoa Pesada",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Miasma Sugador",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plague",
+      "name": "Praga",
+      "description": "O veneno salta de inimigo em inimigo.",
+      "icon": "plague.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "plague_dart",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "10 de mana",
+        "1,3 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Contágio Bifurcado",
+          "icon": "path_fork.png",
+          "effects": [
+            "5 alvos",
+            "+25% de dano"
+          ],
+          "description": "Cada salto se divide em dois e alcança mais alvos.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Alvos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 alvo"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Infecção Concentrada",
+          "icon": "path_single_target.png",
+          "effects": [
+            "2 golpes extras",
+            "35% do dano por golpe extra"
+          ],
+          "description": "Não salta: fica no primeiro alvo e o acerta de novo várias vezes.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Golpe Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 golpe extra"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por golpe extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pústulas",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "20% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Febre",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grave_bond",
+      "name": "Laço Sepulcral",
+      "description": "A força dos mortos protege o necromante.",
+      "icon": "grave_bond.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "toxic_heart",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Vida máxima: +10",
+        "Armadura: +4"
+      ],
+      "paths": []
+    },
+    {
+      "id": "corpse_burst",
+      "name": "Explosão Pútrida",
+      "description": "Uma explosão de podridão envenena todos ao redor.",
+      "icon": "corpse_burst.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 14,
+      "requiredSkillId": "plague",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "16 de mana",
+        "4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Eco Pútrido",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "40% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cadáver Distante",
+          "icon": "path_targeted.png",
+          "effects": [
+            "+10% de área",
+            "+20% de dano"
+          ],
+          "description": "Acontece onde você mira, e não ao seu redor.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ossos Voadores",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "10 projéteis",
+            "60% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Poça Tóxica",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "4 pulsos de fogo no chão",
+            "10% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legion",
+      "name": "Legião",
+      "description": "Mestria do Necromante. Mais dano de veneno, que também vale para os esqueletos.",
+      "icon": "legion.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 20,
+      "requiredSkillId": "grave_bond",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Veneno: +2%",
+        "Intoxicação: +3%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "toxic_rain",
+      "name": "Chuva Tóxica",
+      "description": "Gotas de veneno caem sobre a área escolhida.",
+      "icon": "toxic_rain.png",
+      "column": 1,
+      "row": 4,
+      "requiredLevel": 22,
+      "requiredSkillId": "corpse_burst",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "26 de mana",
+        "7 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Dilúvio Colossal",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Gotas Saltitantes",
+          "icon": "path_bouncing_impact.png",
+          "effects": [
+            "1 quique",
+            "60% do dano por quique"
+          ],
+          "description": "Cada impacto quica para outro inimigo e explode de novo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Quique Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 quique"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por quique"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escolta Tóxica",
+          "icon": "path_around_caster.png",
+          "effects": [
+            "+80% de duração",
+            "+2 impactos"
+          ],
+          "description": "Cai ao seu redor e acompanha você.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 impacto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pântano",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "4 pulsos de fogo no chão",
+            "10% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bone_mages",
+      "name": "Magos da Cripta",
+      "description": "Erguer Esqueletos também ergue magos, que explodem veneno no grupo. Um a mais por ponto.",
+      "icon": "bone_mages.png",
+      "column": 2,
+      "row": 4,
+      "requiredLevel": 24,
+      "requiredSkillId": "legion",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Magos invocados: +1"
+      ],
+      "paths": []
+    }
+  ]
+}

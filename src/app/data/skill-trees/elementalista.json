@@ -1,0 +1,1276 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "fireball",
+      "name": "Bola de Fogo",
+      "description": "Dispara uma esfera que explode onde bater.",
+      "icon": "fireball.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#ff8a3c",
+      "facts": [
+        "Fogo",
+        "8 de mana",
+        "0,8 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Erupção Vulcânica",
+          "icon": "path_cluster.png",
+          "effects": [
+            "4 brasas",
+            "45% do dano em cada brasa"
+          ],
+          "description": "O impacto lança fragmentos nos inimigos próximos, e cada um explode de novo.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Fragmentos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 brasa"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano em cada brasa"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fogo Ricochete",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rastro Infernal",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "6 pulsos de fogo no chão",
+            "7% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rajada de Fogo",
+          "icon": "path_barrage.png",
+          "effects": [
+            "+2 projéteis",
+            "-25% de dano"
+          ],
+          "description": "Dispara mais projéteis em leque, cada um um pouco mais fraco.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ice_lance",
+      "name": "Lança de Gelo",
+      "description": "Lança veloz que atravessa todos os inimigos no caminho.",
+      "icon": "ice_lance.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "fireball",
+      "color": "#7fd8ff",
+      "facts": [
+        "Gelo",
+        "4 de mana",
+        "0,6 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Lança Estilhaçante",
+          "icon": "path_split.png",
+          "effects": [
+            "5 estilhaços",
+            "50% do dano por estilhaço"
+          ],
+          "description": "No primeiro acerto, se parte em estilhaços em leque.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lança Bumerangue",
+          "icon": "path_returning.png",
+          "effects": [
+            "50% do dano na volta"
+          ],
+          "description": "No fim do caminho, volta até você e fere de novo quem estiver no trajeto.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano na volta"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Inverno Cortante",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Leque de Gelo",
+          "icon": "path_barrage.png",
+          "effects": [
+            "+2 projéteis",
+            "-25% de dano"
+          ],
+          "description": "Dispara mais projéteis em leque, cada um um pouco mais fraco.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flame_mantle",
+      "name": "Manto Ígneo",
+      "description": "Chamas giram ao seu redor e queimam quem chegar perto.",
+      "icon": "flame_mantle.png",
+      "column": 1,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "fireball",
+      "color": "#ff8a3c",
+      "facts": [
+        "Fogo",
+        "20 de mana",
+        "12 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Supernova",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Labaredas Caçadoras",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "2 disparos por pulso",
+            "60% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Manto Protetor",
+          "icon": "path_ward.png",
+          "effects": [
+            "20% de dano recebido a menos"
+          ],
+          "description": "Enquanto ativa, você recebe menos dano.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Manto Perpétuo",
+          "icon": "path_ward.png",
+          "effects": [
+            "0% de dano extra enquanto mantida"
+          ],
+          "description": "Fica ativa enquanto houver mana, gastando mana por segundo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Economia",
+              "icon": "augment_mana.png",
+              "effects": [
+                "-8% de custo de mana"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% de dano extra enquanto mantida"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ember_heart",
+      "name": "Coração em Brasa",
+      "description": "Seu fogo queima mais forte e por dentro.",
+      "icon": "ember_heart.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "fireball",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Fogo: +1,5%",
+        "Queimadura: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "chain_lightning",
+      "name": "Tempestade em Cadeia",
+      "description": "Raio que salta entre os inimigos perto do cursor.",
+      "icon": "chain_lightning.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "ice_lance",
+      "color": "#ffe95c",
+      "facts": [
+        "Raio",
+        "10 de mana",
+        "1,3 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Bifurcação",
+          "icon": "path_fork.png",
+          "effects": [
+            "5 alvos",
+            "+25% de dano"
+          ],
+          "description": "Cada salto se divide em dois e alcança mais alvos.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Alvos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 alvo"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Raio Concentrado",
+          "icon": "path_single_target.png",
+          "effects": [
+            "2 golpes extras",
+            "35% do dano por golpe extra"
+          ],
+          "description": "Não salta: fica no primeiro alvo e o acerta de novo várias vezes.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Golpe Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 golpe extra"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por golpe extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sobrecarga",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "20% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Choque Paralisante",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frost_nova",
+      "name": "Nova Glacial",
+      "description": "Explosão ao seu redor que congela os inimigos.",
+      "icon": "frost_nova.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "flame_mantle",
+      "color": "#7fd8ff",
+      "facts": [
+        "Gelo",
+        "16 de mana",
+        "4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Nova Dupla",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "40% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nova Distante",
+          "icon": "path_targeted.png",
+          "effects": [
+            "+10% de área",
+            "+20% de dano"
+          ],
+          "description": "Acontece onde você mira, e não ao seu redor.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Coroa de Estacas",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "10 projéteis",
+            "60% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Prisão de Gelo",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold_blood",
+      "name": "Sangue Gelado",
+      "description": "Domínio sobre o gelo e o raio.",
+      "icon": "cold_blood.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "ember_heart",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Gelo: +1,5%",
+        "Dano de Raio: +1,5%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "blizzard",
+      "name": "Nevasca",
+      "description": "Estacas de gelo caem sobre os inimigos perto do cursor.",
+      "icon": "blizzard.png",
+      "column": 0,
+      "row": 3,
+      "requiredLevel": 14,
+      "requiredSkillId": "chain_lightning",
+      "color": "#7fd8ff",
+      "facts": [
+        "Gelo",
+        "26 de mana",
+        "7 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Geleira Colossal",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Estacas Estilhaçantes",
+          "icon": "path_split.png",
+          "effects": [
+            "3 estilhaços",
+            "40% do dano por estilhaço"
+          ],
+          "description": "Cada impacto lança estilhaços nos inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Olho da Nevasca",
+          "icon": "path_around_caster.png",
+          "effects": [
+            "+80% de duração",
+            "+2 impactos"
+          ],
+          "description": "Cai ao seu redor e acompanha você.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 impacto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Frio Eterno",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meteor_rain",
+      "name": "Chuva de Meteoros",
+      "description": "Meteoros caem sobre os inimigos perto do cursor.",
+      "icon": "meteor_rain.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 16,
+      "requiredSkillId": "frost_nova",
+      "color": "#ff8a3c",
+      "facts": [
+        "Fogo",
+        "28 de mana",
+        "7 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Meteoro Colossal",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Meteoros Saltitantes",
+          "icon": "path_bouncing_impact.png",
+          "effects": [
+            "1 quique",
+            "60% do dano por quique"
+          ],
+          "description": "Cada impacto quica para outro inimigo e explode de novo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Quique Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 quique"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por quique"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Crateras em Chamas",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "4 pulsos de fogo no chão",
+            "10% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Meteoros Fragmentados",
+          "icon": "path_cluster.png",
+          "effects": [
+            "2 brasas",
+            "30% do dano em cada brasa"
+          ],
+          "description": "O impacto lança fragmentos nos inimigos próximos, e cada um explode de novo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Fragmentos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 brasa"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano em cada brasa"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storm_mind",
+      "name": "Mente da Tempestade",
+      "description": "Sua mana cresce e volta mais depressa.",
+      "icon": "storm_mind.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 12,
+      "requiredSkillId": "cold_blood",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Mana máxima: +3",
+        "Mana por segundo: +0,2"
+      ],
+      "paths": []
+    },
+    {
+      "id": "shatter",
+      "name": "Estilhaçar",
+      "description": "Inimigos lentos ou congelados recebem mais dano seu.",
+      "icon": "shatter.png",
+      "column": 0,
+      "row": 4,
+      "requiredLevel": 18,
+      "requiredSkillId": "blizzard",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "+2% de dano contra eles"
+      ],
+      "paths": []
+    },
+    {
+      "id": "dying_sun",
+      "name": "Sol Moribundo",
+      "description": "Um sol flutua até o cursor, queima tudo em volta e colapsa em uma grande explosão.",
+      "icon": "dying_sun.png",
+      "column": 1,
+      "row": 4,
+      "requiredLevel": 22,
+      "requiredSkillId": "meteor_rain",
+      "color": "#ff8a3c",
+      "facts": [
+        "Fogo",
+        "45 de mana",
+        "14 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Buraco Negro",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Erupções Solares",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "3 disparos por pulso",
+            "50% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sol Companheiro",
+          "icon": "path_companion.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Acompanha você por onde for.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sol Errante",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elemental_attunement",
+      "name": "Sintonia Elemental",
+      "description": "Mestria do Elementalista. Mais dano de fogo, gelo e raio.",
+      "icon": "elemental_attunement.png",
+      "column": 2,
+      "row": 4,
+      "requiredLevel": 20,
+      "requiredSkillId": "storm_mind",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Fogo: +1,2%",
+        "Dano de Gelo: +1,2%",
+        "Dano de Raio: +1,2%"
+      ],
+      "paths": []
+    }
+  ]
+}

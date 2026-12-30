@@ -1,0 +1,965 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "shield_bash",
+      "name": "Golpe de Escudo",
+      "description": "Pancada curta que atordoa quem estiver à frente.",
+      "icon": "shield_bash.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "6 de mana",
+        "0,9 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Aríete",
+          "icon": "path_focused.png",
+          "effects": [
+            "+60% de área",
+            "+40% de dano"
+          ],
+          "description": "Golpe estreito e longo, com muito mais dano.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Golpe Certeiro",
+              "icon": "augment_critical.png",
+              "effects": [
+                "+10% de dano crítico"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Giro do Escudo",
+          "icon": "path_full_circle.png",
+          "effects": [
+            "-10% de dano"
+          ],
+          "description": "Acerta tudo ao seu redor, em círculo completo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Onda de Choque",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "25% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golpe Atordoante",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shield_throw",
+      "name": "Escudo Arremessado",
+      "description": "O escudo voa curto, atravessa os inimigos e provoca todos: eles largam o que faziam e vêm até você.",
+      "icon": "shield_throw.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "shield_bash",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "8 de mana",
+        "1,4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Escudo Partido",
+          "icon": "path_split.png",
+          "effects": [
+            "5 estilhaços",
+            "50% do dano por estilhaço"
+          ],
+          "description": "No primeiro acerto, se parte em estilhaços em leque.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escudo Ricochete",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escudo Bumerangue",
+          "icon": "path_returning.png",
+          "effects": [
+            "50% do dano na volta"
+          ],
+          "description": "No fim do caminho, volta até você e fere de novo quem estiver no trajeto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano na volta"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escudo Pesado",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shield_charge",
+      "name": "Investida do Escudo",
+      "description": "Avança com o escudo à frente, atordoa os inimigos onde para e os provoca.",
+      "icon": "shield_charge.png",
+      "column": 1,
+      "row": 1,
+      "requiredLevel": 8,
+      "requiredSkillId": "shield_bash",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "12 de mana",
+        "4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Segunda Investida",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "50% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lascas do Escudo",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "8 projéteis",
+            "50% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Guarda Erguida",
+          "icon": "path_ward.png",
+          "effects": [
+            "25% de dano recebido a menos"
+          ],
+          "description": "Depois de usar, você recebe menos dano por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Atropelar",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bear_hide",
+      "name": "Couro de Urso",
+      "description": "Seu corpo aguenta mais.",
+      "icon": "bear_hide.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "shield_bash",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Vida máxima: +12",
+        "Armadura: +6"
+      ],
+      "paths": []
+    },
+    {
+      "id": "shield_wall",
+      "name": "Muralha de Escudos",
+      "description": "Escudos orbitam você, golpeiam os inimigos e prendem a atenção deles em você.",
+      "icon": "shield_wall.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "shield_throw",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "20 de mana",
+        "12 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Romper a Muralha",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escudos Voadores",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "2 disparos por pulso",
+            "60% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Formação Fechada",
+          "icon": "path_ward.png",
+          "effects": [
+            "20% de dano recebido a menos"
+          ],
+          "description": "Enquanto ativa, você recebe menos dano.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Provocação",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retaliation",
+      "name": "Retaliação",
+      "description": "Devolve num só golpe a força guardada no Castigo, numa onda de choque ao redor.",
+      "icon": "retaliation.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 14,
+      "requiredSkillId": "shield_charge",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "16 de mana",
+        "5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Revide Duplo",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "40% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Revide Distante",
+          "icon": "path_targeted.png",
+          "effects": [
+            "+10% de área",
+            "+20% de dano"
+          ],
+          "description": "Acontece onde você mira, e não ao seu redor.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Estilhaços do Escudo",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "10 projéteis",
+            "60% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Contra-ataque",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steady_defense",
+      "name": "Defesa Firme",
+      "description": "Bloqueia mais e castiga quem está atordoado.",
+      "icon": "steady_defense.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "bear_hide",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Chance de bloqueio: +0,6%",
+        "+2% de dano contra eles"
+      ],
+      "paths": []
+    },
+    {
+      "id": "ancestor_judgement",
+      "name": "Juízo dos Ancestrais",
+      "description": "Um martelo espectral cai sobre cada inimigo ao seu redor.",
+      "icon": "ancestor_judgement.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 18,
+      "requiredSkillId": "retaliation",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "20 de mana",
+        "3 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Sentença",
+          "icon": "path_single_target.png",
+          "effects": [
+            "3 golpes extras",
+            "35% do dano por golpe extra"
+          ],
+          "description": "Concentra tudo no inimigo mais forte, com golpes extras.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Golpe Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 golpe extra"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por golpe extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Martelo Saltador",
+          "icon": "path_chaining_targets.png",
+          "effects": [
+            "2 saltos",
+            "20% do dano por salto"
+          ],
+          "description": "Cada golpe salta para inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano por salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Conselho dos Mortos",
+          "icon": "path_echo.png",
+          "effects": [
+            "2 ondas",
+            "20% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Martelo do Juízo",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endurance",
+      "name": "Vigor",
+      "description": "Vida e mana voltam mais depressa.",
+      "icon": "endurance.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 12,
+      "requiredSkillId": "steady_defense",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Vida por segundo: +0,6",
+        "Mana por segundo: +0,15"
+      ],
+      "paths": []
+    },
+    {
+      "id": "living_wall",
+      "name": "Muralha Viva",
+      "description": "Mestria do Guardião. Mais armadura e bloqueio, e por isso golpes de escudo mais fortes.",
+      "icon": "living_wall.png",
+      "column": 2,
+      "row": 4,
+      "requiredLevel": 20,
+      "requiredSkillId": "endurance",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Armadura: +10",
+        "Chance de bloqueio: +0,5%"
+      ],
+      "paths": []
+    }
+  ]
+}

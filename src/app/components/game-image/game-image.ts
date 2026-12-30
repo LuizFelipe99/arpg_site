@@ -31,8 +31,8 @@ export class GameImage {
   readonly sizes = input('(min-width: 78rem) 74rem, 92vw');
   readonly isPriority = input(false);
 
-  protected readonly largeSource = computed(() => `images/shots/${this.name()}-1600.webp`);
+  protected readonly largeSource = computed(() => `images/screenshots/${this.name()}-1600.webp`);
   protected readonly sourceSet = computed(
-    () => `images/shots/${this.name()}-800.webp 800w, ${this.largeSource()} 1600w`,
+    () => `images/screenshots/${this.name()}-800.webp 800w, ${this.largeSource()} 1600w`,
   );
 }

@@ -1,0 +1,70 @@
+<header aria-live="polite">
+  <img [src]="'images/skills/' + skill().icon" alt="" width="128" height="128" />
+  <div>
+    <h4>{{ skill().name }}</h4>
+    <p class="facts">{{ skill().facts.join(', ') }}</p>
+  </div>
+</header>
+<p>{{ skill().description }}</p>
+
+@if (skill().paths.length) {
+  <p class="rule">
+    Quatro caminhos, e você ativa até dois. O começo libera nos níveis
+    {{ listLevels(upgradeLevels().root) }}, o caminho no {{ listLevels(upgradeLevels().path) }} e as
+    pontas nos {{ listLevels(upgradeLevels().tip) }}.
+  </p>
+  <ul class="paths">
+    @for (path of skill().paths; track path.name) {
+      <li>
+        <div class="upgrade">
+          <img
+            [src]="'images/skills/' + path.root.icon"
+            alt=""
+            width="128"
+            height="128"
+            loading="lazy"
+          />
+          <p>
+            {{ path.root.name }}<small>{{ path.root.effects.join(', ') }}</small>
+          </p>
+        </div>
+        <div class="upgrade transformation">
+          <img
+            [src]="'images/skills/' + path.icon"
+            alt=""
+            width="128"
+            height="128"
+            loading="lazy"
+          />
+          <div>
+            <h5>{{ path.name }}</h5>
+            <p>{{ path.description }}</p>
+          </div>
+        </div>
+        @for (tip of path.tips; track $index) {
+          <div class="upgrade">
+            <img
+              [src]="'images/skills/' + tip.icon"
+              alt=""
+              width="128"
+              height="128"
+              loading="lazy"
+            />
+            <p>
+              {{ tip.name }}<small>{{ tip.effects.join(', ') }}</small>
+            </p>
+          </div>
+        }
+      </li>
+    }
+  </ul>
+} @else {
+  <div class="passive">
+    <p>Com 1 ponto:</p>
+    <ul>
+      @for (effect of skill().effects; track effect) {
+        <li>{{ effect }}</li>
+      }
+    </ul>
+  </div>
+}

@@ -5,7 +5,6 @@ export interface Specialization {
   readonly summary: string;
   readonly styleName: string;
   readonly styleDescription: string;
-  readonly signatureSkills: readonly string[];
 }
 
 export interface HeroOrder {
@@ -25,7 +24,6 @@ export const heroOrders: readonly HeroOrder[] = [
         styleName: 'Convergência',
         styleDescription:
           'Trocar de elemento acumula até 3 cargas de dano. Repetir o mesmo zera tudo.',
-        signatureSkills: ['Chuva de Meteoros', 'Nevasca', 'Sol Moribundo'],
       },
       {
         id: 'ceifador',
@@ -35,7 +33,6 @@ export const heroOrders: readonly HeroOrder[] = [
         styleName: 'Almas',
         styleDescription:
           'De perto, causa mais dano e se cura. Cada abate guarda uma alma que fortalece você.',
-        signatureSkills: ['Colheita', 'Chuva de Almas', 'Abismo'],
       },
       {
         id: 'necromante',
@@ -44,7 +41,6 @@ export const heroOrders: readonly HeroOrder[] = [
         summary: 'Ergue esqueletos para lutar e apanhar no lugar dele.',
         styleName: 'Legião',
         styleDescription: 'Cada esqueleto de pé reduz o dano que você recebe.',
-        signatureSkills: ['Erguer Esqueletos', 'Explosão Pútrida', 'Chuva Tóxica'],
       },
     ],
   },
@@ -58,7 +54,6 @@ export const heroOrders: readonly HeroOrder[] = [
         summary: 'Salta para o meio dos inimigos e só melhora a partir daí.',
         styleName: 'Cercado',
         styleDescription: 'Cada inimigo colado em você dá mais dano e mais resistência, até 8.',
-        signatureSkills: ['Salto Esmagador', 'Redemoinho de Machados', 'Ragnarök'],
       },
       {
         id: 'guardiao',
@@ -67,7 +62,6 @@ export const heroOrders: readonly HeroOrder[] = [
         summary: 'Chama todo mundo para o escudo e devolve de uma vez.',
         styleName: 'Castigo',
         styleDescription: 'Os golpes que você recebe ou bloqueia carregam a Retaliação.',
-        signatureSkills: ['Escudo Arremessado', 'Muralha de Escudos', 'Retaliação'],
       },
       {
         id: 'duelista',
@@ -77,7 +71,6 @@ export const heroOrders: readonly HeroOrder[] = [
         styleName: 'Ritmo',
         styleDescription:
           'Bater sem parar no mesmo alvo aumenta o dano. Aparar garante um crítico.',
-        signatureSkills: ['Golpe Cintilante', 'Dança das Lâminas', 'Mil Cortes'],
       },
     ],
   },
@@ -91,7 +84,6 @@ export const heroOrders: readonly HeroOrder[] = [
         summary: 'Cobre o céu de flechas e limpa o mapa.',
         styleName: 'Cadência',
         styleDescription: 'Quanto mais inimigos acerta, mais rápido dispara.',
-        signatureSkills: ['Tiro Múltiplo', 'Chuva de Flechas', 'Tempestade de Aço'],
       },
       {
         id: 'peconha',
@@ -100,7 +92,6 @@ export const heroOrders: readonly HeroOrder[] = [
         summary: 'Bate, corre e deixa o veneno terminar o serviço.',
         styleName: 'Embalo',
         styleDescription: 'Enquanto você não para, fica mais rápido e o veneno mais forte.',
-        signatureSkills: ['Flecha Envenenada', 'Veneno Saltitante', 'Toxina Letal'],
       },
       {
         id: 'atirador',
@@ -109,7 +100,6 @@ export const heroOrders: readonly HeroOrder[] = [
         summary: 'Para, mira e resolve com uma flecha só.',
         styleName: 'Mira',
         styleDescription: 'Ficar parado enche a Mira. Um tiro poderoso gasta tudo de uma vez.',
-        signatureSkills: ['Tiro Preciso', 'Flecha Perfurante', 'Disparo Final'],
       },
     ],
   },

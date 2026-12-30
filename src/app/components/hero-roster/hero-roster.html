@@ -1,14 +1,14 @@
 <div class="orders">
   @for (order of heroOrders; track order.name) {
-    <div class="order">
+    <div>
       <h3>{{ order.name }}</h3>
       <ul>
         @for (hero of order.specializations; track hero.id) {
           <li>
             <button
               type="button"
-              [attr.aria-pressed]="hero === selectedHero()"
-              (click)="selectedHero.set(hero)"
+              [attr.aria-pressed]="hero === requestedHero()"
+              (click)="selectHero(hero)"
             >
               <img
                 [src]="'images/heroes/' + hero.portrait + '.webp'"
@@ -25,20 +25,21 @@
     </div>
   }
 </div>
-<div class="detail" aria-live="polite">
-  <img
-    [src]="'images/heroes/' + selectedHero().portrait + '.webp'"
-    [alt]="selectedHero().name"
-    width="256"
-    height="256"
-    loading="lazy"
-  />
-  <div class="description">
-    <h3>{{ selectedHero().name }}</h3>
-    <p class="summary">{{ selectedHero().summary }}</p>
-    <p>
-      <strong>{{ selectedHero().styleName }}:</strong> {{ selectedHero().styleDescription }}
-    </p>
-    <p class="skills">Magias: {{ selectedHero().signatureSkills.join(', ') }}</p>
+<app-skill-tree [tree]="displayedTree()">
+  <div class="hero">
+    <img
+      [src]="'images/heroes/' + displayedHero().portrait + '.webp'"
+      alt=""
+      width="256"
+      height="256"
+      loading="lazy"
+    />
+    <div class="description" aria-live="polite">
+      <h3>{{ displayedHero().name }}</h3>
+      <p class="summary">{{ displayedHero().summary }}</p>
+      <p>
+        <strong>{{ displayedHero().styleName }}:</strong> {{ displayedHero().styleDescription }}
+      </p>
+    </div>
   </div>
-</div>
+</app-skill-tree>

@@ -1,0 +1,34 @@
+<ng-content />
+<div class="tree">
+  <h4>Árvore de magias</h4>
+  <div class="grid" [style.--row-count]="rowCount()">
+    <svg [attr.viewBox]="'0 0 3 ' + rowCount()" preserveAspectRatio="none" aria-hidden="true">
+      @for (connection of connections(); track connection.id) {
+        <line
+          [attr.x1]="connection.startX"
+          [attr.y1]="connection.startY"
+          [attr.x2]="connection.endX"
+          [attr.y2]="connection.endY"
+        />
+      }
+    </svg>
+    @for (skill of tree().skills; track skill.id) {
+      <button
+        type="button"
+        [class.is-passive]="!skill.paths.length"
+        [style.grid-column]="skill.column + 1"
+        [style.grid-row]="skill.row + 1"
+        [style.--skill-color]="skill.color"
+        [attr.aria-pressed]="skill === selectedSkill()"
+        [attr.aria-label]="skill.name + ', nível ' + skill.requiredLevel"
+        [title]="skill.name"
+        (click)="selectSkill(skill)"
+      >
+        <img [src]="'images/skills/' + skill.icon" alt="" width="128" height="128" loading="lazy" />
+        <span>{{ skill.requiredLevel }}</span>
+      </button>
+    }
+  </div>
+  <p>O número é o nível que libera a magia. As redondas são passivas.</p>
+</div>
+<app-skill-details #details [skill]="selectedSkill()" [upgradeLevels]="tree().upgradeLevels" />

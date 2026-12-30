@@ -7,6 +7,17 @@ export interface GameUpdate {
 
 export const gameUpdates: readonly GameUpdate[] = [
   {
+    isoDate: '2026-12-30',
+    date: '30 de dezembro',
+    title: 'O jogo de cara nova',
+    changes: [
+      'Todas as janelas, botões e barras no visual sombrio, com pedra, ferro, ouro e osso.',
+      'Tela de entrada com o card no centro e o elmo por cima.',
+      'Inventário maior, que mostra mais linhas da mochila de uma vez.',
+      'Mercado maior e rolagem na lista de atributos.',
+    ],
+  },
+  {
     isoDate: '2026-12-29',
     date: '29 de dezembro',
     title: 'Resistências, tiers e um launcher novo',

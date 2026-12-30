@@ -1,0 +1,1248 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "cleave",
+      "name": "Golpe Brutal",
+      "description": "Golpe largo à frente. Cada inimigo atingido enche a Fúria.",
+      "icon": "cleave.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "0,8 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Estocada",
+          "icon": "path_focused.png",
+          "effects": [
+            "+60% de área",
+            "+40% de dano"
+          ],
+          "description": "Golpe estreito e longo, com muito mais dano.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Golpe Certeiro",
+              "icon": "augment_critical.png",
+              "effects": [
+                "+10% de dano crítico"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Giro Mortal",
+          "icon": "path_full_circle.png",
+          "effects": [
+            "-10% de dano"
+          ],
+          "description": "Acerta tudo ao seu redor, em círculo completo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Carnificina",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "25% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golpe Atordoante",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leap_slam",
+      "name": "Salto Esmagador",
+      "description": "Salta para o meio dos inimigos e esmaga quem estiver lá. Cada um atingido enche a Fúria.",
+      "icon": "leap_slam.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "cleave",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "3,5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Tremor Secundário",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "50% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lascas de Pedra",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "8 projéteis",
+            "50% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pouso Firme",
+          "icon": "path_ward.png",
+          "effects": [
+            "25% de dano recebido a menos"
+          ],
+          "description": "Depois de usar, você recebe menos dano por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Impacto Atordoante",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war_cry",
+      "name": "Grito de Guerra",
+      "description": "Um grito que fere os inimigos perto, aumenta seu dano e enche a Fúria de uma vez.",
+      "icon": "war_cry.png",
+      "column": 1,
+      "row": 1,
+      "requiredLevel": 8,
+      "requiredSkillId": "cleave",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "12 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Coro de Guerra",
+          "icon": "path_echo.png",
+          "effects": [
+            "2 ondas",
+            "50% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grito Inabalável",
+          "icon": "path_ward.png",
+          "effects": [
+            "10% de dano recebido a menos"
+          ],
+          "description": "Depois de usar, você recebe menos dano por alguns segundos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grito Aterrador",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Grito de Desafio",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blood_thirst",
+      "name": "Sede de Sangue",
+      "description": "Seus golpes ferem mais e sangram mais.",
+      "icon": "blood_thirst.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 4,
+      "requiredSkillId": "cleave",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano Físico: +1,5%",
+        "Sangramento: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "whirlwind",
+      "name": "Redemoinho de Machados",
+      "description": "Gira com o machado, ferindo tudo em volta por alguns segundos.",
+      "icon": "whirlwind.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 12,
+      "requiredSkillId": "leap_slam",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "30 de Fúria",
+        "5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Golpe Final",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Machados Caçadores",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "2 disparos por pulso",
+            "60% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Olho do Furacão",
+          "icon": "path_ward.png",
+          "effects": [
+            "20% de dano recebido a menos"
+          ],
+          "description": "Enquanto ativa, você recebe menos dano.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Redemoinho",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axe_storm",
+      "name": "Chuva de Machados",
+      "description": "Machados giram do céu em volta de onde você está.",
+      "icon": "axe_storm.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 16,
+      "requiredSkillId": "war_cry",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "40 de Fúria",
+        "7 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Machado do Gigante",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Machados Saltitantes",
+          "icon": "path_bouncing_impact.png",
+          "effects": [
+            "1 quique",
+            "60% do dano por quique"
+          ],
+          "description": "Cada impacto quica para outro inimigo e explode de novo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Quique Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 quique"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por quique"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Escolta de Aço",
+          "icon": "path_around_caster.png",
+          "effects": [
+            "+80% de duração",
+            "+2 impactos"
+          ],
+          "description": "Cai ao seu redor e acompanha você.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 impacto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Machados Pesados",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "killer_instinct",
+      "name": "Instinto Assassino",
+      "description": "Você encontra o ponto fraco.",
+      "icon": "killer_instinct.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "blood_thirst",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Chance crítica: +0,4%",
+        "Dano crítico: +1,5%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "ancestral_totem",
+      "name": "Totem Ancestral",
+      "description": "Finca aos seus pés um totem dos ancestrais que golpeia os inimigos por perto.",
+      "icon": "ancestral_totem.png",
+      "column": 0,
+      "row": 3,
+      "requiredLevel": 24,
+      "requiredSkillId": "whirlwind",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "35 de Fúria",
+        "14 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Chamado do Totem",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Olhos do Totem",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "3 disparos por pulso",
+            "50% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Espírito Guardião",
+          "icon": "path_companion.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Acompanha você por onde for.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Peso Ancestral",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ground_rupture",
+      "name": "Ruptura",
+      "description": "Golpeia o chão e abre uma fenda que fere todos ao redor.",
+      "icon": "ground_rupture.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 20,
+      "requiredSkillId": "axe_storm",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "25 de Fúria",
+        "4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Réplica",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "40% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Falha Distante",
+          "icon": "path_targeted.png",
+          "effects": [
+            "+10% de área",
+            "+20% de dano"
+          ],
+          "description": "Acontece onde você mira, e não ao seu redor.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Estilhaços da Terra",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "10 projéteis",
+            "60% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Terra Rachada",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "4 pulsos de fogo no chão",
+            "10% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "battle_frenzy",
+      "name": "Frenesi",
+      "description": "Ataca mais rápido e se cura a cada abate.",
+      "icon": "battle_frenzy.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 18,
+      "requiredSkillId": "killer_instinct",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Velocidade de ataque: +1%",
+        "Vida por abate: +1"
+      ],
+      "paths": []
+    },
+    {
+      "id": "ragnarok",
+      "name": "Ragnarök",
+      "description": "O golpe final do Viking. Gasta toda a Fúria e abre o chão em chamas aos seus pés por vários segundos: quanto mais Fúria, mais forte.",
+      "icon": "ragnarok.png",
+      "column": 1,
+      "row": 4,
+      "requiredLevel": 30,
+      "requiredSkillId": "ground_rupture",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "Gasta toda a Fúria, a partir de 50",
+        "14 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Fim dos Tempos",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fenda Faminta",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lama Profunda",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Terremoto",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,25 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berserker_fury",
+      "name": "Fúria Berserker",
+      "description": "Mestria do Viking. Mais dano físico e vida a cada abate.",
+      "icon": "berserker_fury.png",
+      "column": 2,
+      "row": 4,
+      "requiredLevel": 26,
+      "requiredSkillId": "battle_frenzy",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano Físico: +2%",
+        "Vida por abate: +1,5"
+      ],
+      "paths": []
+    }
+  ]
+}

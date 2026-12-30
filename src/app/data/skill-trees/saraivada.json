@@ -1,0 +1,949 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "multishot",
+      "name": "Tiro Múltiplo",
+      "description": "Dispara um leque de flechas que atravessam os inimigos.",
+      "icon": "multishot.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "6 de mana",
+        "0,7 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Flechas Partidas",
+          "icon": "path_split.png",
+          "effects": [
+            "5 estilhaços",
+            "50% do dano por estilhaço"
+          ],
+          "description": "No primeiro acerto, se parte em estilhaços em leque.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Flechas Ricochete",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Saraivada Ampla",
+          "icon": "path_barrage.png",
+          "effects": [
+            "+2 projéteis",
+            "-25% de dano"
+          ],
+          "description": "Dispara mais projéteis em leque, cada um um pouco mais fraco.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pontas Explosivas",
+          "icon": "path_cluster.png",
+          "effects": [
+            "4 brasas",
+            "45% do dano em cada brasa"
+          ],
+          "description": "O impacto lança fragmentos nos inimigos próximos, e cada um explode de novo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Fragmentos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 brasa"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano em cada brasa"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tumble",
+      "name": "Rolamento",
+      "description": "Rola na direção escolhida e acerta quem estiver onde para.",
+      "icon": "tumble.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "multishot",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "8 de mana",
+        "3 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Rolamento Duplo",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "50% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Leque de Flechas",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "8 projéteis",
+            "50% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Esquiva",
+          "icon": "path_ward.png",
+          "effects": [
+            "25% de dano recebido a menos"
+          ],
+          "description": "Depois de usar, você recebe menos dano por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rede",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steady_aim",
+      "name": "Mira Firme",
+      "description": "Flechas acertam pontos fracos com mais frequência.",
+      "icon": "steady_aim.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "multishot",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Chance crítica: +0,4%",
+        "Dano crítico: +1,5%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "explosive_arrow",
+      "name": "Flecha Explosiva",
+      "description": "Uma flecha que explode no impacto e atordoa quem estiver perto.",
+      "icon": "explosive_arrow.png",
+      "column": 1,
+      "row": 1,
+      "requiredLevel": 8,
+      "requiredSkillId": "multishot",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "9 de mana",
+        "1 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Fragmentação",
+          "icon": "path_cluster.png",
+          "effects": [
+            "4 brasas",
+            "45% do dano em cada brasa"
+          ],
+          "description": "O impacto lança fragmentos nos inimigos próximos, e cada um explode de novo.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Fragmentos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 brasa"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano em cada brasa"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Flecha Ricochete",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rastro Ferino",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "6 pulsos de fogo no chão",
+            "7% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Saraivada Explosiva",
+          "icon": "path_barrage.png",
+          "effects": [
+            "+2 projéteis",
+            "-25% de dano"
+          ],
+          "description": "Dispara mais projéteis em leque, cada um um pouco mais fraco.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spike_trap",
+      "name": "Armadilha de Estacas",
+      "description": "Espalha estacas no chão que ferem e prendem quem passar.",
+      "icon": "spike_trap.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "tumble",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "14 de mana",
+        "5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Explosão Final",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Armadilha Rastejante",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Espinhos Farpados",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mola Atordoante",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,25 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full_quiver",
+      "name": "Aljava Farta",
+      "description": "Dispara mais rápido e com mais força.",
+      "icon": "full_quiver.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "steady_aim",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Velocidade de ataque: +1%",
+        "Dano Físico: +1,2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "arrow_rain",
+      "name": "Chuva de Flechas",
+      "description": "Flechas caem do céu sobre a área escolhida.",
+      "icon": "arrow_rain.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 14,
+      "requiredSkillId": "explosive_arrow",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "24 de mana",
+        "6 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Flecha Colossal",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Flechas Saltitantes",
+          "icon": "path_bouncing_impact.png",
+          "effects": [
+            "1 quique",
+            "60% do dano por quique"
+          ],
+          "description": "Cada impacto quica para outro inimigo e explode de novo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Quique Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 quique"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por quique"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cobertura",
+          "icon": "path_around_caster.png",
+          "effects": [
+            "+80% de duração",
+            "+2 impactos"
+          ],
+          "description": "Cai ao seu redor e acompanha você.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 impacto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Flechas Estilhaçantes",
+          "icon": "path_split.png",
+          "effects": [
+            "3 estilhaços",
+            "40% do dano por estilhaço"
+          ],
+          "description": "Cada impacto lança estilhaços nos inimigos próximos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hail_mastery",
+      "name": "Saraivada",
+      "description": "Mestria da Saraivada. Mais dano físico e vida a cada abate.",
+      "icon": "hail_mastery.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 20,
+      "requiredSkillId": "full_quiver",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano Físico: +2%",
+        "Vida por abate: +1"
+      ],
+      "paths": []
+    },
+    {
+      "id": "steel_storm",
+      "name": "Tempestade de Aço",
+      "description": "Uma chuva enorme de flechas cai por vários segundos.",
+      "icon": "steel_storm.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 22,
+      "requiredSkillId": "arrow_rain",
+      "color": "#f2d3a8",
+      "facts": [
+        "Físico",
+        "45 de mana",
+        "14 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Lança do Céu",
+          "icon": "path_colossal.png",
+          "effects": [
+            "110% da soma dos impactos em um só"
+          ],
+          "description": "Junta todos os impactos em um único golpe gigante.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+10% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+12% da soma dos impactos em um só"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Aço Saltitante",
+          "icon": "path_bouncing_impact.png",
+          "effects": [
+            "1 quique",
+            "60% do dano por quique"
+          ],
+          "description": "Cada impacto quica para outro inimigo e explode de novo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Quique Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 quique"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por quique"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tempestade Pessoal",
+          "icon": "path_around_caster.png",
+          "effects": [
+            "+80% de duração",
+            "+2 impactos"
+          ],
+          "description": "Cai ao seu redor e acompanha você.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Reforços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 impacto"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Aço Pesado",
+          "icon": "path_stunning.png",
+          "effects": [
+            "0,6 s de atordoamento"
+          ],
+          "description": "Os inimigos atingidos ficam atordoados por um instante.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+0,1 s de atordoamento"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "upgradeLevels": {
+    "root": [
+      5,
+      10,
+      15
+    ],
+    "path": [
+      20
+    ],
+    "tip": [
+      30,
+      60,
+      90
+    ]
+  },
+  "skills": [
+    {
+      "id": "poison_arrow",
+      "name": "Flecha Envenenada",
+      "description": "Uma flecha que atravessa os inimigos e acumula doses de veneno.",
+      "icon": "poison_arrow.png",
+      "column": 1,
+      "row": 0,
+      "requiredLevel": 1,
+      "requiredSkillId": null,
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "5 de mana",
+        "0,5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Flecha Partida",
+          "icon": "path_split.png",
+          "effects": [
+            "5 estilhaços",
+            "50% do dano por estilhaço"
+          ],
+          "description": "No primeiro acerto, se parte em estilhaços em leque.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Estilhaços",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 estilhaço"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por estilhaço"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Flecha Saltitante",
+          "icon": "path_ricochet.png",
+          "effects": [
+            "3 saltos",
+            "60% do dano em cada salto"
+          ],
+          "description": "Ao acertar um inimigo, também salta de inimigo em inimigo.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano em cada salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Poça Venenosa",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "6 pulsos de fogo no chão",
+            "7% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Toxina Fragilizante",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venom_roll",
+      "name": "Rolamento Peçonhento",
+      "description": "Rola na direção escolhida e envenena quem estiver onde para.",
+      "icon": "venom_roll.png",
+      "column": 0,
+      "row": 1,
+      "requiredLevel": 6,
+      "requiredSkillId": "poison_arrow",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "8 de mana",
+        "3 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Rolamento Duplo",
+          "icon": "path_echo.png",
+          "effects": [
+            "1 onda",
+            "50% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Espinhos Venenosos",
+          "icon": "path_radial_shards.png",
+          "effects": [
+            "8 projéteis",
+            "50% do dano por projétil"
+          ],
+          "description": "Solta projéteis em todas as direções.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Projéteis",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 projétil"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+8% do dano por projétil"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Couraça",
+          "icon": "path_ward.png",
+          "effects": [
+            "25% de dano recebido a menos"
+          ],
+          "description": "Depois de usar, você recebe menos dano por alguns segundos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a menos"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rastro Tóxico",
+          "icon": "path_scorched_ground.png",
+          "effects": [
+            "4 pulsos de fogo no chão",
+            "10% do dano por pulso"
+          ],
+          "description": "Onde acerta, o chão continua ferindo por alguns segundos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Chão Teimoso",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 pulso de fogo no chão"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1% do dano por pulso"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venom_gland",
+      "name": "Glândula de Veneno",
+      "description": "O veneno das flechas fere mais e acumula com mais força.",
+      "icon": "venom_gland.png",
+      "column": 2,
+      "row": 1,
+      "requiredLevel": 3,
+      "requiredSkillId": "poison_arrow",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Dano de Veneno: +1,5%",
+        "Intoxicação: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "jumping_venom",
+      "name": "Veneno Saltitante",
+      "description": "Uma flecha cujo veneno salta de inimigo em inimigo.",
+      "icon": "jumping_venom.png",
+      "column": 1,
+      "row": 1,
+      "requiredLevel": 8,
+      "requiredSkillId": "poison_arrow",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "10 de mana",
+        "1,4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Veneno Bifurcado",
+          "icon": "path_fork.png",
+          "effects": [
+            "5 alvos",
+            "+25% de dano"
+          ],
+          "description": "Cada salto se divide em dois e alcança mais alvos.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Alvos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 alvo"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Picada Concentrada",
+          "icon": "path_single_target.png",
+          "effects": [
+            "2 golpes extras",
+            "35% do dano por golpe extra"
+          ],
+          "description": "Não salta: fica no primeiro alvo e o acerta de novo várias vezes.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Golpe Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 golpe extra"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por golpe extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Estouro Venenoso",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "20% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Paralisia",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toxic_cloud",
+      "name": "Nuvem Tóxica",
+      "description": "Uma flecha que estoura numa nuvem de veneno onde cai.",
+      "icon": "toxic_cloud.png",
+      "column": 0,
+      "row": 2,
+      "requiredLevel": 10,
+      "requiredSkillId": "venom_roll",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "12 de mana",
+        "4 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Explosão Final",
+          "icon": "path_final_eruption.png",
+          "effects": [
+            "+6 acertos somados à explosão final"
+          ],
+          "description": "Ao terminar, explode com todo o dano acumulado.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Acúmulo",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+1 acertos somados à explosão final"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nuvem Caçadora",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Névoa Pesada",
+          "icon": "path_slowing.png",
+          "effects": [
+            "40% de lentidão"
+          ],
+          "description": "Os inimigos atingidos ficam lentos.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% de lentidão"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Névoa Corrosiva",
+          "icon": "path_cursing.png",
+          "effects": [
+            "15% de dano recebido a mais pelos inimigos"
+          ],
+          "description": "Os inimigos atingidos ficam amaldiçoados e recebem mais dano de tudo.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Essência Pura",
+              "icon": "augment_effect.png",
+              "effects": [
+                "+10% de efeito do elemento"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+4% de dano recebido a mais pelos inimigos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hunter_hide",
+      "name": "Couro de Caçador",
+      "description": "Mais vida e passos mais leves.",
+      "icon": "hunter_hide.png",
+      "column": 2,
+      "row": 2,
+      "requiredLevel": 8,
+      "requiredSkillId": "venom_gland",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Vida máxima: +9",
+        "Velocidade de movimento: +0,5%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "sting",
+      "name": "Ferroada",
+      "description": "Três flechas certeiras nos inimigos mais perto da mira.",
+      "icon": "sting.png",
+      "column": 1,
+      "row": 2,
+      "requiredLevel": 14,
+      "requiredSkillId": "jumping_venom",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "14 de mana",
+        "2,5 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Ferroada Final",
+          "icon": "path_single_target.png",
+          "effects": [
+            "3 golpes extras",
+            "35% do dano por golpe extra"
+          ],
+          "description": "Concentra tudo no inimigo mais forte, com golpes extras.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Golpe Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 golpe extra"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por golpe extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ferroadas em Cadeia",
+          "icon": "path_chaining_targets.png",
+          "effects": [
+            "2 saltos",
+            "20% do dano por salto"
+          ],
+          "description": "Cada golpe salta para inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Salto Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 salto"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano por salto"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ferroadas Repetidas",
+          "icon": "path_echo.png",
+          "effects": [
+            "2 ondas",
+            "20% do dano por onda extra"
+          ],
+          "description": "Repete o efeito logo depois, com menos força.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Eco Extra",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 onda"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% do dano por onda extra"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pústula",
+          "icon": "path_bursting_targets.png",
+          "effects": [
+            "25% do dano em cada estouro"
+          ],
+          "description": "Cada inimigo atingido estoura e fere quem estiver perto.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+5% do dano em cada estouro"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venom_mastery",
+      "name": "Peçonha",
+      "description": "Mestria da Peçonha. O veneno acumula com muito mais força.",
+      "icon": "venom_mastery.png",
+      "column": 2,
+      "row": 3,
+      "requiredLevel": 20,
+      "requiredSkillId": "hunter_hide",
+      "color": null,
+      "facts": [
+        "Passiva"
+      ],
+      "effects": [
+        "Intoxicação: +4%",
+        "Dano de Veneno: +2%"
+      ],
+      "paths": []
+    },
+    {
+      "id": "lethal_toxin",
+      "name": "Toxina Letal",
+      "description": "Uma esfera de veneno avança devagar, corrói tudo por perto e explode no fim.",
+      "icon": "lethal_toxin.png",
+      "column": 1,
+      "row": 3,
+      "requiredLevel": 22,
+      "requiredSkillId": "sting",
+      "color": "#86e04a",
+      "facts": [
+        "Veneno",
+        "45 de mana",
+        "14 s de recarga"
+      ],
+      "effects": [],
+      "paths": [
+        {
+          "name": "Vórtice Tóxico",
+          "icon": "path_pulling.png",
+          "effects": [
+            "100% de força de atração"
+          ],
+          "description": "Puxa os inimigos próximos para o centro.",
+          "root": {
+            "name": "Potência",
+            "icon": "augment_damage.png",
+            "effects": [
+              "+8% de dano"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+8% de área"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+25% de força de atração"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Gotas Caçadoras",
+          "icon": "path_hunting_sparks.png",
+          "effects": [
+            "3 disparos por pulso",
+            "50% do dano por disparo"
+          ],
+          "description": "A cada pulso, dispara contra inimigos próximos.",
+          "root": {
+            "name": "Precisão",
+            "icon": "augment_critical.png",
+            "effects": [
+              "+4% de chance crítica"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Mais Disparos",
+              "icon": "augment_count.png",
+              "effects": [
+                "+1 disparo por pulso"
+              ]
+            },
+            {
+              "name": "Intensidade",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+10% do dano por disparo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Frasco Fiel",
+          "icon": "path_companion.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Acompanha você por onde for.",
+          "root": {
+            "name": "Fluxo",
+            "icon": "augment_cooldown.png",
+            "effects": [
+              "-6% de tempo de recarga"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Amplitude",
+              "icon": "augment_radius.png",
+              "effects": [
+                "+6% de área"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Toxina Errante",
+          "icon": "path_seeking.png",
+          "effects": [
+            "+25% de duração"
+          ],
+          "description": "Persegue os inimigos sozinho.",
+          "root": {
+            "name": "Essência",
+            "icon": "augment_effect.png",
+            "effects": [
+              "+10% de efeito do elemento"
+            ]
+          },
+          "tips": [
+            {
+              "name": "Persistência",
+              "icon": "augment_duration.png",
+              "effects": [
+                "+10% de duração"
+              ]
+            },
+            {
+              "name": "Força",
+              "icon": "augment_damage.png",
+              "effects": [
+                "+6% de dano"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
