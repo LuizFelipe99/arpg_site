@@ -19,7 +19,7 @@ import { ReleaseService } from '../../core/release.service';
     }
 
     p {
-      color: var(--mist);
+      color: var(--ash);
     }
 
     @media (max-width: 30rem) {

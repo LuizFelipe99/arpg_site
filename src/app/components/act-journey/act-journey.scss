@@ -24,7 +24,7 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(var(--abyss), transparent 18%, transparent 65%, var(--abyss));
+    background: linear-gradient(var(--night), transparent 18%, transparent 65%, var(--night));
   }
 }
 
@@ -45,9 +45,9 @@ button {
   min-height: 4rem;
   padding: 0.6rem 0.25rem;
   border: 0;
-  border-bottom: 3px solid var(--hull);
+  border-bottom: 3px solid var(--stone);
   background: none;
-  color: var(--mist);
+  color: var(--ash);
   line-height: 1.25;
 
   span {
@@ -55,7 +55,7 @@ button {
   }
 
   &:hover {
-    color: var(--frost);
+    color: var(--bone);
   }
 
   &[aria-pressed='true'] {
@@ -82,7 +82,7 @@ button {
 }
 
 .grounds {
-  color: var(--mist);
+  color: var(--ash);
 }
 
 blockquote {
@@ -96,12 +96,8 @@ blockquote {
   }
 
   footer {
-    color: var(--mist);
+    color: var(--ash);
   }
-}
-
-.faceted {
-  background: var(--act-color);
 }
 
 @media (max-width: 56rem) {
@@ -109,7 +105,7 @@ blockquote {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .act > .faceted {
+  .act > .framed {
     order: -1;
   }
 

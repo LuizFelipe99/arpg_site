@@ -17,7 +17,7 @@ header {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  color: var(--frost);
+  color: var(--bone);
   font: 700 1.25rem/1 var(--title-font);
   text-decoration: none;
 }
@@ -31,12 +31,11 @@ nav {
 nav a:not(.button) {
   padding-block: 0.6rem;
   border-bottom: 2px solid transparent;
-  color: var(--frost);
-  font-weight: 500;
+  color: var(--bone);
   text-decoration: none;
 
   &:hover {
-    color: var(--portal);
+    color: var(--gold);
   }
 
   &.is-current {
@@ -45,9 +44,9 @@ nav a:not(.button) {
 }
 
 nav .button {
-  --cut: 10px;
-  min-height: 2.75rem;
-  padding: 0.5rem 1.4rem;
+  --end-width: 2rem;
+  min-height: 2.9rem;
+  padding: 0 0.4rem;
 }
 
 .menu-toggle {
@@ -59,8 +58,8 @@ nav .button {
     display: block;
     min-height: 2.75rem;
     padding: 0.5rem 1rem;
-    border: 1px solid var(--steel);
-    background: var(--abyss);
+    border: 1px solid var(--iron);
+    background: var(--night);
     font-weight: 700;
   }
 
@@ -72,8 +71,8 @@ nav .button {
     align-items: stretch;
     gap: 0;
     padding: 0.5rem var(--gutter) 1.5rem;
-    border-block: 1px solid var(--steel);
-    background: var(--abyss);
+    border-block: 1px solid var(--iron);
+    background: var(--night);
   }
 
   nav.is-open {

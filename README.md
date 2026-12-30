@@ -44,6 +44,6 @@ node scripts/import-skill-trees.mjs C:\Users\quero\Desktop\dev\godot\arpg
 
 ## Créditos
 
-- Cenário da capa, heróis e mapa do mundo: arte própria do ARPG Base.
+- Cenário da capa, molduras, botões, heróis e mapa do mundo: arte própria do ARPG Base.
 - Prints: capturados do jogo. Parte dos monstros é adaptada do Pixel Crawler, de [Anokolisa](https://anokolisa.itch.io), e parte dos ícones de item, do pacote de [AssetSmithy](https://assetsmithy.itch.io).
-- Fontes: Cinzel e Alegreya Sans, sob a SIL Open Font License.
+- Fontes: Cinzel e Philosopher, sob a SIL Open Font License.

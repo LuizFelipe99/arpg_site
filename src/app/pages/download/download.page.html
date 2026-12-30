@@ -9,12 +9,10 @@
 </header>
 
 <div class="page-section platforms">
-  <section class="faceted windows">
+  <section class="window">
     <div>
       <h2>Windows</h2>
-      <a class="button button-primary" [href]="gameLinks.windowsLauncher"
-        >Baixar para Windows{{ launcherSizeLabel() }}</a
-      >
+      <a class="button button-primary" [href]="gameLinks.windowsLauncher">Baixar para Windows</a>
       <ol>
         <li>
           Abra o <strong>{{ launcherFileName }}</strong>. Ele instala o jogo e o mantém atualizado.
@@ -28,22 +26,22 @@
           Clique em <strong>Jogar</strong> e, na tela de entrada, em <strong>Jogar offline</strong>.
         </li>
       </ol>
-      <p class="note">Para Windows de 64 bits. O launcher baixa o jogo na primeira vez.</p>
+      <p class="note">
+        Para Windows de 64 bits. O launcher{{ launcherSizeLabel() }} baixa o jogo na primeira vez.
+      </p>
     </div>
   </section>
 
-  <section class="faceted">
+  <section class="window">
     <div>
       <h2>Android</h2>
-      <a class="button" [href]="gameLinks.androidPackage"
-        >Baixar para Android{{ androidSizeLabel() }}</a
-      >
+      <a class="button" [href]="gameLinks.androidPackage">Baixar para Android</a>
       <ol>
         <li>Abra o arquivo baixado e permita a instalação de fonte desconhecida.</li>
         <li>Na tela de entrada, toque em <strong>Jogar offline</strong>.</li>
         <li>Para atualizar, baixe de novo e instale por cima. O personagem continua salvo.</li>
       </ol>
-      <p class="note">Versão de teste, para aparelhos de 64 bits.</p>
+      <p class="note">Versão de teste{{ androidSizeLabel() }}, para aparelhos de 64 bits.</p>
     </div>
   </section>
 </div>

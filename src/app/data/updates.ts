@@ -14,7 +14,9 @@ export const gameUpdates: readonly GameUpdate[] = [
       'Todas as janelas, botões e barras no visual sombrio, com pedra, ferro, ouro e osso.',
       'Tela de entrada com o card no centro e o elmo por cima.',
       'Inventário maior, que mostra mais linhas da mochila de uma vez.',
-      'Mercado maior e rolagem na lista de atributos.',
+      'Launcher novo, com o portal em brasa.',
+      'Janelas maiores e mais fáceis de ler, e Mercado ampliado.',
+      'Ponteiros do mouse para escolher em Cosméticos, com efeito ao clicar.',
     ],
   },
   {

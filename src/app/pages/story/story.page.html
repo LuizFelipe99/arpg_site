@@ -1,10 +1,12 @@
 <article>
-  <header class="page-section page-intro">
-    <h1>A Chama Partida</h1>
-    <p class="lead">
-      O coração que aquecia o mundo rachou, e cada pedaço dele virou um monstro. Você desce atrás da
-      rachadura, até a forja onde tudo começou.
-    </p>
+  <header class="hall">
+    <div class="page-section page-intro">
+      <h1>A Chama Partida</h1>
+      <p class="lead">
+        O coração que aquecia o mundo rachou, e cada pedaço dele virou um monstro. Você desce atrás
+        da rachadura, até a forja onde tudo começou.
+      </p>
+    </div>
   </header>
 
   <section class="page-section reading">
@@ -64,7 +66,7 @@
     <ol class="towns">
       @for (act of acts; track act.number) {
         <li [style.--act-color]="act.color">
-          <div class="faceted">
+          <div class="framed">
             <app-game-image
               [name]="'town-' + act.number"
               [description]="'A cidade de ' + act.town + ' vista de cima, no jogo'"

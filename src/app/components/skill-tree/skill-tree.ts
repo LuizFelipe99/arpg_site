@@ -27,6 +27,7 @@ const visibleDetailsLimit = 0.75;
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './skill-tree.html',
   styleUrl: './skill-tree.scss',
+  host: { class: 'window' },
 })
 export class SkillTreeView {
   readonly tree = input.required<SkillTree>();

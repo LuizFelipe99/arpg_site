@@ -53,9 +53,8 @@
             ],
             "styles": [
               "node_modules/@fontsource/cinzel/latin-700.css",
-              "node_modules/@fontsource/alegreya-sans/latin-400.css",
-              "node_modules/@fontsource/alegreya-sans/latin-500.css",
-              "node_modules/@fontsource/alegreya-sans/latin-700.css",
+              "node_modules/@fontsource/philosopher/latin-400.css",
+              "node_modules/@fontsource/philosopher/latin-700.css",
               "src/styles.scss"
             ],
             "server": "src/main.server.ts",

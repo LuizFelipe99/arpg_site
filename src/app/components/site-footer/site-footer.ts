@@ -25,8 +25,8 @@ import { gameName } from '../../core/game-links';
       width: min(100% - 2 * var(--gutter), var(--page-width));
       margin: calc(var(--section-space) / 2) auto 0;
       padding-block: 2rem 3rem;
-      border-top: 1px solid var(--hull);
-      color: var(--mist);
+      border-top: 1px solid var(--stone);
+      color: var(--ash);
       font-size: 1.0625rem;
     }
 

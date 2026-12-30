@@ -1,6 +1,6 @@
 <ng-content />
 <div class="tree">
-  <h4>Árvore de magias</h4>
+  <h4 class="plate">Árvore de magias</h4>
   <div class="grid" [style.--row-count]="rowCount()">
     <svg [attr.viewBox]="'0 0 3 ' + rowCount()" preserveAspectRatio="none" aria-hidden="true">
       @for (connection of connections(); track connection.id) {

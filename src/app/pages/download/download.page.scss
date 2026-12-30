@@ -3,7 +3,7 @@
 }
 
 .version {
-  color: var(--portal);
+  color: var(--gold);
 }
 
 .platforms {
@@ -18,12 +18,7 @@
   align-content: start;
   gap: 1.5rem;
   height: 100%;
-  padding: clamp(1.5rem, 4vw, 3rem);
-  background: var(--depth);
-}
-
-.platforms .windows > div {
-  background: var(--hull);
+  padding: clamp(1.75rem, 4vw, 3.25rem) clamp(1rem, 3vw, 2.5rem);
 }
 
 .button {
@@ -43,7 +38,7 @@ li::marker {
 }
 
 .note {
-  color: var(--mist);
+  color: var(--ash);
   font-size: 1.0625rem;
 }
 
@@ -57,7 +52,7 @@ dl {
     justify-content: space-between;
     gap: 1rem;
     padding-block: 0.7rem;
-    border-bottom: 1px solid var(--hull);
+    border-bottom: 1px solid var(--stone);
   }
 }
 
@@ -66,7 +61,7 @@ dt {
 }
 
 dd {
-  color: var(--mist);
+  color: var(--ash);
   text-align: right;
 }
 

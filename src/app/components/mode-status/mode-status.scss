@@ -1,7 +1,7 @@
 :host {
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: 1px;
+  gap: 1.5rem;
 }
 
 div {
@@ -12,7 +12,7 @@ div {
 }
 
 .offline {
-  background: var(--hull);
+  padding: clamp(2rem, 5vw, 3.5rem);
 
   h3 {
     font-size: clamp(1.5rem, 3vw, 2.1rem);
@@ -24,8 +24,8 @@ div {
 }
 
 .online {
-  border: 1px dashed var(--steel);
-  color: var(--mist);
+  border: 1px dashed var(--iron);
+  color: var(--ash);
 }
 
 ul {
@@ -50,7 +50,7 @@ li {
 }
 
 .online li::before {
-  border: 1px solid var(--mist);
+  border: 1px solid var(--ash);
   background: none;
 }
 

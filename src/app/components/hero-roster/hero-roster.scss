@@ -8,8 +8,10 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
 
-  h3 {
-    margin-bottom: 0.6rem;
+  > div {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 0.6rem;
   }
 
   ul {
@@ -26,10 +28,11 @@ button {
   gap: 0.35rem;
   width: 100%;
   height: 100%;
-  padding: 0.6rem 0.25rem;
-  border: 1px solid transparent;
-  background: var(--depth);
-  color: var(--mist);
+  padding: 0.35rem 0 0.2rem;
+  border: 0.85rem solid transparent;
+  border-image: url('/images/interface/button.webp') 32 fill / 0.85rem stretch;
+  background: none;
+  color: var(--bone);
   font-size: 1.0625rem;
   line-height: 1.15;
 
@@ -38,14 +41,11 @@ button {
   }
 
   &:hover {
-    border-color: var(--steel);
-    color: var(--frost);
+    border-image-source: url('/images/interface/button-hover.webp');
   }
 
   &[aria-pressed='true'] {
-    border-color: var(--portal);
-    background: var(--hull);
-    color: var(--frost);
+    border-image-source: url('/images/interface/button-active.webp');
   }
 }
 
@@ -53,11 +53,27 @@ button {
   display: grid;
   align-content: start;
   gap: 1.25rem;
+}
 
-  > img {
-    width: 13rem;
-    margin-inline: auto;
-    filter: drop-shadow(0 0 2.5rem rgb(47 180 255 / 35%));
+.portrait {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 15rem;
+  aspect-ratio: 336 / 348;
+  margin-inline: auto;
+  background: radial-gradient(circle at 50% 55%, rgb(200 78 24 / 55%), transparent 62%);
+
+  img {
+    width: 10rem;
+    margin-top: 0.75rem;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('/images/interface/portrait.webp') center / 100% 100%;
   }
 }
 
@@ -80,11 +96,12 @@ button {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  button img {
-    width: 4rem;
+  button {
+    border-width: 0.6rem;
+    font-size: 1rem;
   }
 
-  .hero > img {
-    width: 11rem;
+  button img {
+    width: 4rem;
   }
 }
