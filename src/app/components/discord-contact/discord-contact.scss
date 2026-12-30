@@ -1,0 +1,42 @@
+:host {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 1rem;
+  padding: clamp(2.5rem, 5vw, 3.5rem) clamp(1.75rem, 4vw, 3.25rem);
+  background-clip: padding-box;
+}
+
+.plate {
+  justify-self: stretch;
+}
+
+.username {
+  color: #fff0cc;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.feedback {
+  min-height: 1.55em;
+  color: var(--gold);
+  text-align: center;
+}
+
+.button {
+  background: none;
+}
+
+ol {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding-left: 1.4rem;
+}
+
+li::marker {
+  color: var(--ember);
+  font-weight: 700;
+}

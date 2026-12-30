@@ -102,6 +102,12 @@
   }
 }
 
+.support {
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
+}
+
 .call {
   align-content: center;
   min-height: 36rem;

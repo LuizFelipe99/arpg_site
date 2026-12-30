@@ -45,6 +45,13 @@ export const routes: Routes = [
     data: { description: 'Baixe ARPG Base grátis para Windows ou Android e jogue offline.' },
   },
   {
+    path: 'apoiar',
+    loadComponent: () =>
+      import('./pages/support/support.page').then((module) => module.SupportPage),
+    title: 'Apoie o ARPG Base',
+    data: { description: 'Ajude o ARPG Base testando, dando ideias, divulgando ou doando.' },
+  },
+  {
     path: '404',
     loadComponent: () =>
       import('./pages/not-found/not-found.page').then((module) => module.NotFoundPage),

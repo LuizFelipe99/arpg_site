@@ -3,6 +3,7 @@ const latestDownloadUrl = `${repositoryUrl}/releases/latest/download`;
 
 export const gameName = 'ARPG Base';
 export const launcherFileName = 'ArpgLauncher.exe';
+export const discordUsername = 'thoooger';
 export const androidFileName = 'ARPG-Base.apk';
 
 export const gameLinks = {

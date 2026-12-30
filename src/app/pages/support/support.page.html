@@ -1,0 +1,26 @@
+<header class="page-section page-intro">
+  <h1>Apoie o projeto</h1>
+  <p class="lead">
+    ARPG Base é grátis e feito por dois desenvolvedores. Dá para ajudar de vários jeitos, e só um
+    deles envolve dinheiro.
+  </p>
+</header>
+
+<div class="page-section ways">
+  <dl>
+    @for (option of supportOptions; track option.name) {
+      <div>
+        <dt>{{ option.name }}</dt>
+        <dd>{{ option.text }}</dd>
+      </div>
+    }
+  </dl>
+  <app-discord-contact />
+</div>
+
+<section class="page-section promise">
+  <h2>Doação não compra vantagem</h2>
+  <p class="lead">
+    Quem doa e quem não doa jogam o mesmo jogo, com os mesmos itens e as mesmas chances.
+  </p>
+</section>

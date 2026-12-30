@@ -22,6 +22,7 @@ export class SiteHeader {
     { path: '/historia', label: 'História' },
     { path: '/o-jogo', label: 'O jogo' },
     { path: '/novidades', label: 'Novidades' },
+    { path: '/apoiar', label: 'Apoiar' },
   ];
 
   protected toggleMenu(): void {

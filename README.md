@@ -22,6 +22,8 @@ Importe este repositório na Vercel e clique em **Deploy**. O `vercel.json` já 
 | O que | Arquivo |
 |---|---|
 | Nome do jogo e links de download | `src/app/core/game-links.ts` |
+| Usuário do Discord para apoio | `src/app/core/game-links.ts` |
+| Formas de apoiar | `src/app/data/support-options.ts` |
 | Novidades | `src/app/data/updates.ts` |
 | Atos e chefes | `src/app/data/acts.ts` |
 | Classes | `src/app/data/heroes.ts` |

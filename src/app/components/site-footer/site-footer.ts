@@ -16,6 +16,7 @@ import { gameName } from '../../core/game-links';
         <a href="https://assetsmithy.itch.io" rel="noopener">AssetSmithy</a>.
       </p>
       <a routerLink="/baixar">Baixar o jogo</a>
+      <a routerLink="/apoiar">Apoiar o projeto</a>
     </footer>
   `,
   styles: `
