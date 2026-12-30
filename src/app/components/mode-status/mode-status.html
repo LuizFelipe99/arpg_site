@@ -1,0 +1,17 @@
+<div class="offline">
+  <h3>Modo offline: dá para jogar hoje</h3>
+  <ul>
+    @for (item of availableNow; track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+</div>
+<div class="online">
+  <h3>Modo online: em construção</h3>
+  <ul>
+    @for (item of underConstruction; track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+  <p>Ainda sem data. O personagem online vai começar do zero, separado do offline.</p>
+</div>

@@ -1,0 +1,119 @@
+:host {
+  display: block;
+}
+
+.map {
+  --map-height: clamp(15rem, 34vw, 30rem);
+  --map-width: calc(var(--map-height) * 5.7778);
+  position: relative;
+  height: var(--map-height);
+  overflow: hidden;
+  container-type: inline-size;
+
+  img {
+    width: var(--map-width);
+    max-width: none;
+    height: 100%;
+    transform: translateX(
+      clamp(100cqw - var(--map-width), 50cqw - var(--map-center) * var(--map-width), 0px)
+    );
+    transition: transform 1100ms cubic-bezier(0.5, 0, 0.15, 1);
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(var(--abyss), transparent 18%, transparent 65%, var(--abyss));
+  }
+}
+
+.journey {
+  position: relative;
+  width: min(100% - 2 * var(--gutter), var(--page-width));
+  margin: -2.5rem auto 0;
+}
+
+.act-picker {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+button {
+  display: grid;
+  width: 100%;
+  min-height: 4rem;
+  padding: 0.6rem 0.25rem;
+  border: 0;
+  border-bottom: 3px solid var(--hull);
+  background: none;
+  color: var(--mist);
+  line-height: 1.25;
+
+  span {
+    font: 700 1.25rem/1.2 var(--title-font);
+  }
+
+  &:hover {
+    color: var(--frost);
+  }
+
+  &[aria-pressed='true'] {
+    border-color: var(--button-color);
+    color: var(--button-color);
+  }
+}
+
+.act {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  padding-top: 2.5rem;
+}
+
+.account {
+  display: grid;
+  gap: 1rem;
+
+  h3 {
+    font-size: 1.9rem;
+  }
+}
+
+.grounds {
+  color: var(--mist);
+}
+
+blockquote {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+
+  p {
+    color: var(--act-color);
+    font: 700 1.4rem/1.35 var(--title-font);
+  }
+
+  footer {
+    color: var(--mist);
+  }
+}
+
+.faceted {
+  background: var(--act-color);
+}
+
+@media (max-width: 56rem) {
+  .act {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .act > .faceted {
+    order: -1;
+  }
+
+  button span {
+    font-size: clamp(0.8rem, 3.2vw, 1.25rem);
+  }
+}

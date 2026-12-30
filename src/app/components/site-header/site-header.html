@@ -1,0 +1,28 @@
+<header>
+  <a class="brand" routerLink="/" (click)="closeMenu()">
+    <img src="icon.png" alt="" width="44" height="44" />
+    {{ gameName }}
+  </a>
+  <button
+    class="menu-toggle"
+    type="button"
+    aria-controls="navegacao"
+    [attr.aria-expanded]="isMenuOpen()"
+    (click)="toggleMenu()"
+  >
+    {{ isMenuOpen() ? 'Fechar' : 'Menu' }}
+  </button>
+  <nav id="navegacao" aria-label="Principal" [class.is-open]="isMenuOpen()">
+    @for (link of navigationLinks; track link.path) {
+      <a
+        [routerLink]="link.path"
+        routerLinkActive="is-current"
+        ariaCurrentWhenActive="page"
+        (click)="closeMenu()"
+      >
+        {{ link.label }}
+      </a>
+    }
+    <a class="button button-primary" routerLink="/baixar" (click)="closeMenu()">Baixar</a>
+  </nav>
+</header>

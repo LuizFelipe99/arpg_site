@@ -1,0 +1,52 @@
+.page-intro {
+  max-width: none;
+}
+
+.version {
+  color: var(--portal);
+}
+
+article {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 44rem);
+  gap: 0.75rem 2rem;
+  padding-block: 2.25rem;
+  border-top: 1px solid var(--hull);
+}
+
+time {
+  padding-top: 0.3rem;
+  color: var(--mist);
+}
+
+h2 {
+  font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+}
+
+ul {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+li {
+  position: relative;
+  padding-left: 1.4rem;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--ember);
+    transform: rotate(45deg);
+  }
+}
+
+@media (max-width: 48rem) {
+  article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

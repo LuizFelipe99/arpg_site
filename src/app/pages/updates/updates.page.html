@@ -1,0 +1,23 @@
+<header class="page-section page-intro">
+  <h1>Novidades</h1>
+  <p class="lead">O jogo muda quase todo dia. Aqui fica o que entrou de mais importante.</p>
+  @if (release.versionSummary(); as versionSummary) {
+    <p class="version">{{ versionSummary }}</p>
+  }
+</header>
+
+<div class="page-section">
+  @for (update of gameUpdates; track update.isoDate) {
+    <article>
+      <time [attr.datetime]="update.isoDate">{{ update.date }}</time>
+      <div>
+        <h2>{{ update.title }}</h2>
+        <ul>
+          @for (change of update.changes; track change) {
+            <li>{{ change }}</li>
+          }
+        </ul>
+      </div>
+    </article>
+  }
+</div>

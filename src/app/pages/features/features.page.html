@@ -1,0 +1,82 @@
+<header class="page-section page-intro">
+  <h1>Feito para montar build e testar no limite</h1>
+  <p class="lead">
+    A campanha tem cinco atos. Depois dela vêm duas dificuldades, as Fendas sem nível máximo e o
+    chefe que junta todos os outros.
+  </p>
+</header>
+
+@for (showcase of featureShowcases; track showcase.title) {
+  <section class="page-section showcase">
+    <div class="faceted">
+      <app-game-image
+        [name]="showcase.image"
+        [description]="showcase.imageDescription"
+        [isPriority]="$first"
+        sizes="(min-width: 56rem) 46rem, 92vw"
+      />
+    </div>
+    <div class="text">
+      <h2>{{ showcase.title }}</h2>
+      <p>{{ showcase.text }}</p>
+      @if (showcase.image === 'window-inventory') {
+        <ul class="rarities" aria-label="Raridades, da mais comum à mais rara">
+          @for (rarity of itemRarities; track rarity.name) {
+            <li [style.color]="rarity.color">{{ rarity.name }}</li>
+          }
+        </ul>
+      }
+    </div>
+  </section>
+}
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>O mapa também joga contra você</h2>
+    <p class="lead">Vencer o chefe de um ato libera uma surpresa nova nos mapas seguintes.</p>
+  </div>
+  <dl class="details">
+    @for (mechanic of mapMechanics; track mechanic.name) {
+      <div>
+        <dt>{{ mechanic.name }}</dt>
+        <dd>{{ mechanic.text }}</dd>
+      </div>
+    }
+  </dl>
+</section>
+
+<section class="page-section rifts">
+  <div class="section-heading">
+    <h2>As Fendas não têm fundo</h2>
+    <p class="lead">
+      Seis minutos, um mapa sorteado e monstros de todos os atos misturados. Vença o guardião a
+      tempo e o próximo nível abre. No caminho, cinco chefes:
+    </p>
+  </div>
+  <dl>
+    @for (boss of riftBosses; track boss.name) {
+      <div>
+        <dt>{{ boss.name }}</dt>
+        <dd>{{ boss.text }}</dd>
+      </div>
+    }
+  </dl>
+</section>
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>E mais</h2>
+  </div>
+  <dl class="details">
+    @for (feature of smallerFeatures; track feature.name) {
+      <div>
+        <dt>{{ feature.name }}</dt>
+        <dd>{{ feature.text }}</dd>
+      </div>
+    }
+  </dl>
+</section>
+
+<section class="page-section">
+  <app-download-options />
+</section>

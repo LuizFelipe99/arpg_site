@@ -1,0 +1,38 @@
+<div class="map" aria-hidden="true">
+  <img src="images/world-map.webp" alt="" width="3120" height="540" loading="lazy" />
+</div>
+<div class="journey">
+  <ul class="act-picker" aria-label="Atos">
+    @for (act of acts; track act.number) {
+      <li>
+        <button
+          type="button"
+          [style.--button-color]="act.color"
+          [attr.aria-pressed]="act === selectedAct()"
+          (click)="selectedAct.set(act)"
+        >
+          Ato {{ act.number }}
+          <span>{{ act.name }}</span>
+        </button>
+      </li>
+    }
+  </ul>
+  <div class="act">
+    <div class="account" aria-live="polite">
+      <h3>{{ selectedAct().town }}</h3>
+      <p>{{ selectedAct().summary }}</p>
+      <p class="grounds">Mapas de caça: {{ selectedAct().huntingGrounds.join(', ') }}.</p>
+      <blockquote>
+        <p>{{ selectedAct().bossQuote }}</p>
+        <footer>{{ selectedAct().bossName }}, {{ selectedAct().bossTitle }}</footer>
+      </blockquote>
+    </div>
+    <div class="faceted">
+      <app-game-image
+        [name]="'boss-' + selectedAct().number"
+        [description]="'Luta contra ' + selectedAct().bossName + ', ' + selectedAct().bossTitle"
+        sizes="(min-width: 56rem) 42rem, 92vw"
+      />
+    </div>
+  </div>
+</div>

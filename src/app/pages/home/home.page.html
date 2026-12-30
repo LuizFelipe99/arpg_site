@@ -1,0 +1,64 @@
+<section class="hero">
+  <div class="portal" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 48rem)" srcset="images/portal-mobile.webp" />
+      <img src="images/portal.webp" alt="" width="2592" height="864" fetchpriority="high" />
+    </picture>
+  </div>
+  <div class="invitation">
+    <h1>{{ gameName }}</h1>
+    <p class="premise">O coração do mundo rachou. Cada pedaço virou um monstro.</p>
+    <p class="pitch">
+      RPG de ação grátis. Escolha entre nove especializações, monte a sua build e desça de ato em
+      ato atrás da rachadura.
+    </p>
+    <app-download-options />
+    <p class="mode">Por enquanto, só o modo offline. O online está em construção.</p>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>É assim que se joga</h2>
+    <p class="lead">
+      Câmera de cima, mapas lotados e magias que cobrem a tela. Estas imagens saíram direto do jogo.
+    </p>
+  </div>
+  <app-shot-gallery />
+</section>
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>Nove jeitos de lutar</h2>
+    <p class="lead">
+      Três classes, três especializações em cada. Cada uma pede um jeito diferente de jogar.
+    </p>
+  </div>
+  <app-hero-roster />
+</section>
+
+<section class="world">
+  <div class="page-section">
+    <div class="section-heading">
+      <h2>Cinco atos atrás da rachadura</h2>
+      <p class="lead">
+        Cada ato tem uma cidade, quatro mapas de caça e um pedaço da chama no trono.
+      </p>
+    </div>
+  </div>
+  <app-act-journey />
+  <p class="page-section"><a routerLink="/historia">Ler a história de Valdren</a></p>
+</section>
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>O que já dá para jogar</h2>
+  </div>
+  <app-mode-status />
+</section>
+
+<section class="page-section call">
+  <h2>A forja ainda está rachada</h2>
+  <p class="lead">Baixe, crie seu herói e clique em Jogar offline. Não precisa de conta.</p>
+  <app-download-options />
+</section>

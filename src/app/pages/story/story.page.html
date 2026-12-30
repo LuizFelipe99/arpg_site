@@ -1,0 +1,92 @@
+<article>
+  <header class="page-section page-intro">
+    <h1>A Chama Partida</h1>
+    <p class="lead">
+      O coração que aquecia o mundo rachou, e cada pedaço dele virou um monstro. Você desce atrás da
+      rachadura, até a forja onde tudo começou.
+    </p>
+  </header>
+
+  <section class="page-section reading">
+    <h2>O mundo antes</h2>
+    <p>
+      As terras de Valdren eram aquecidas por baixo. No fundo da terra batia a Forja Primeva, um
+      coração de magma que esquentava o solo, derretia o gelo do norte na primavera e mantinha as
+      marés calmas. O povo não sabia direito o que havia lá embaixo. Sabia apenas que a terra era
+      morna e que o fogo das lareiras nunca apagava por completo.
+    </p>
+    <p>Quatro forças nasciam desse calor e o mantinham em equilíbrio:</p>
+    <dl>
+      @for (force of balanceForces; track force.name) {
+        <div>
+          <dt>{{ force.name }}</dt>
+          <dd>{{ force.duty }}</dd>
+        </div>
+      }
+    </dl>
+  </section>
+
+  <section class="page-section reading">
+    <h2>A Ruptura</h2>
+    <p>
+      Ninguém sabe quem bateu primeiro. As histórias da Vila do Carvalho contam que o coração
+      cansou. As do Porto Cinzento falam que alguém tentou roubar o fogo. Sobre o resultado não há
+      dúvida: a Forja Primeva rachou.
+    </p>
+    <p>
+      Da rachadura escaparam pedaços de chama viva. Cada um caiu num lugar e tomou para si a força
+      que encontrou lá.
+    </p>
+  </section>
+
+  <section class="page-section reading">
+    <h2>Você é um Desperto</h2>
+    <p>
+      Alguns sobreviventes acordaram com um pouco da chama dentro de si. Eles sentem as pedras de
+      caminho, abrem portais de volta para a cidade e aguentam mais do que qualquer pessoa comum.
+    </p>
+    <p>
+      O Mago lê a chama como linguagem. O Guerreiro aguenta a chama no corpo. O Arqueiro acerta a
+      chama de longe. Você escolhe qual deles atende ao chamado.
+    </p>
+  </section>
+
+  <section class="page-section">
+    <h2>As cinco cidades</h2>
+    <img
+      class="world-map"
+      src="images/world-map.webp"
+      alt="Mapa de Valdren, do bosque a oeste até a terra escura a leste"
+      width="3120"
+      height="540"
+      loading="lazy"
+    />
+    <ol class="towns">
+      @for (act of acts; track act.number) {
+        <li [style.--act-color]="act.color">
+          <div class="faceted">
+            <app-game-image
+              [name]="'town-' + act.number"
+              [description]="'A cidade de ' + act.town + ' vista de cima, no jogo'"
+              sizes="(min-width: 56rem) 40rem, 92vw"
+            />
+          </div>
+          <div class="town">
+            <h3>Ato {{ act.number }}: {{ act.town }}</h3>
+            <p>{{ act.summary }}</p>
+            <p class="boss">No fim do caminho espera {{ act.bossName }}, {{ act.bossTitle }}.</p>
+          </div>
+        </li>
+      }
+    </ol>
+  </section>
+
+  <section class="page-section call">
+    <h2>O resto você descobre lá embaixo</h2>
+    <p class="lead">
+      Vinte pedras da memória estão espalhadas pelos mapas. Juntas, elas contam o que aconteceu no
+      dia da Ruptura.
+    </p>
+    <app-download-options />
+  </section>
+</article>

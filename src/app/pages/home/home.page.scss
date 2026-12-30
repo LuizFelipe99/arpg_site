@@ -1,0 +1,144 @@
+.hero {
+  --hero-height: max(42rem, min(100svh, 62rem));
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: var(--hero-height);
+  overflow: hidden;
+}
+
+.portal {
+  position: absolute;
+  inset: 0;
+
+  img {
+    position: absolute;
+    top: 0;
+    left: 70%;
+    width: auto;
+    max-width: none;
+    height: 100%;
+    transform: translateX(-50%);
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: 43%;
+    left: 70%;
+    width: calc(var(--hero-height) * 0.75);
+    aspect-ratio: 1;
+    background: radial-gradient(closest-side, rgb(80 190 255 / 45%), transparent);
+    mix-blend-mode: screen;
+    transform: translate(-50%, -50%);
+    animation: portal-breath 6s ease-in-out infinite alternate;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    background:
+      linear-gradient(rgb(6 13 24 / 85%), transparent 16%),
+      linear-gradient(transparent 75%, var(--abyss)),
+      linear-gradient(90deg, rgb(6 13 24 / 92%) 12%, rgb(6 13 24 / 55%) 40%, transparent 58%);
+  }
+}
+
+@keyframes portal-breath {
+  from {
+    opacity: 0.15;
+  }
+
+  to {
+    opacity: 0.75;
+  }
+}
+
+.invitation {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  gap: 1.5rem;
+  width: min(100% - 2 * var(--gutter), var(--page-width));
+  margin-inline: auto;
+  padding-block: 7rem 4rem;
+
+  > * {
+    max-width: 34rem;
+  }
+
+  h1 {
+    font-size: clamp(3.75rem, 9vw, 7.5rem);
+    line-height: 0.95;
+    max-width: 5ch;
+    text-transform: uppercase;
+  }
+}
+
+.premise {
+  font: 700 clamp(1.35rem, 2.4vw, 1.75rem) / 1.35 var(--title-font);
+}
+
+.pitch {
+  font-size: 1.3125rem;
+}
+
+.mode {
+  padding-left: 1rem;
+  border-left: 3px solid var(--ember);
+}
+
+.world {
+  .section-heading {
+    margin-bottom: 0;
+  }
+
+  > .page-section:first-child {
+    padding-bottom: 1rem;
+  }
+}
+
+.call {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (max-width: 48rem) {
+  .hero {
+    display: block;
+    min-height: 0;
+  }
+
+  .portal {
+    position: relative;
+    height: min(118vw, 30rem);
+
+    img {
+      left: 50%;
+    }
+
+    &::before {
+      left: 50%;
+      width: 90vw;
+    }
+
+    &::after {
+      background:
+        linear-gradient(rgb(6 13 24 / 92%), transparent 24%),
+        linear-gradient(transparent 60%, var(--abyss) 97%);
+    }
+  }
+
+  .invitation {
+    margin-top: -4.5rem;
+    padding-block: 0 2rem;
+
+    h1 {
+      max-width: none;
+      font-size: clamp(2.6rem, 13vw, 5rem);
+    }
+  }
+}

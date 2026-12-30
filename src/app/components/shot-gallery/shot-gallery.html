@@ -1,0 +1,20 @@
+<figure>
+  <div class="faceted">
+    <app-game-image [name]="selectedShot().image" [description]="selectedShot().caption" />
+  </div>
+  <figcaption aria-live="polite">{{ selectedShot().caption }}</figcaption>
+</figure>
+<ul>
+  @for (shot of shots; track shot.image) {
+    <li>
+      <button
+        type="button"
+        [attr.aria-pressed]="shot === selectedShot()"
+        [attr.aria-label]="'Ver ' + shot.caption"
+        (click)="selectedShot.set(shot)"
+      >
+        <app-game-image [name]="shot.image" description="" sizes="12rem" />
+      </button>
+    </li>
+  }
+</ul>

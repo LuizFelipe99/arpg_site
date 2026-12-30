@@ -1,0 +1,100 @@
+<header class="page-section page-intro">
+  <h1>Baixar o jogo</h1>
+  <p class="lead">
+    Grátis, sem conta e sem anúncio. Você joga offline, com o progresso salvo no seu aparelho.
+  </p>
+  @if (release.versionSummary(); as versionSummary) {
+    <p class="version">{{ versionSummary }}</p>
+  }
+</header>
+
+<div class="page-section platforms">
+  <section class="faceted windows">
+    <div>
+      <h2>Windows</h2>
+      <a class="button button-primary" [href]="gameLinks.windowsLauncher"
+        >Baixar para Windows{{ launcherSizeLabel() }}</a
+      >
+      <ol>
+        <li>
+          Abra o <strong>{{ launcherFileName }}</strong>. Ele instala o jogo e o mantém atualizado.
+        </li>
+        <li>
+          Se o Windows mostrar um aviso azul, clique em <strong>Mais informações</strong> e depois
+          em <strong>Executar assim mesmo</strong>. Ele aparece porque o launcher ainda não tem
+          assinatura digital.
+        </li>
+        <li>
+          Clique em <strong>Jogar</strong> e, na tela de entrada, em <strong>Jogar offline</strong>.
+        </li>
+      </ol>
+      <p class="note">Para Windows de 64 bits. O launcher baixa o jogo na primeira vez.</p>
+    </div>
+  </section>
+
+  <section class="faceted">
+    <div>
+      <h2>Android</h2>
+      <a class="button" [href]="gameLinks.androidPackage"
+        >Baixar para Android{{ androidSizeLabel() }}</a
+      >
+      <ol>
+        <li>Abra o arquivo baixado e permita a instalação de fonte desconhecida.</li>
+        <li>Na tela de entrada, toque em <strong>Jogar offline</strong>.</li>
+        <li>Para atualizar, baixe de novo e instale por cima. O personagem continua salvo.</li>
+      </ol>
+      <p class="note">Versão de teste, para aparelhos de 64 bits.</p>
+    </div>
+  </section>
+</div>
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>O que você vai jogar</h2>
+  </div>
+  <app-mode-status />
+</section>
+
+<section class="page-section">
+  <div class="section-heading">
+    <h2>Controles no PC</h2>
+  </div>
+  <dl>
+    <div>
+      <dt>WASD</dt>
+      <dd>Andar</dd>
+    </div>
+    <div>
+      <dt>Mouse</dt>
+      <dd>Mirar</dd>
+    </div>
+    <div>
+      <dt>Botão esquerdo</dt>
+      <dd>Atacar</dd>
+    </div>
+    <div>
+      <dt>Botão direito e 1 a 4</dt>
+      <dd>Magias</dd>
+    </div>
+    <div>
+      <dt>Espaço</dt>
+      <dd>Esquivar</dd>
+    </div>
+    <div>
+      <dt>Q e E</dt>
+      <dd>Poções de vida e mana</dd>
+    </div>
+    <div>
+      <dt>I</dt>
+      <dd>Inventário</dd>
+    </div>
+    <div>
+      <dt>C</dt>
+      <dd>Personagem e magias</dd>
+    </div>
+    <div>
+      <dt>T</dt>
+      <dd>Portal para a cidade</dd>
+    </div>
+  </dl>
+</section>

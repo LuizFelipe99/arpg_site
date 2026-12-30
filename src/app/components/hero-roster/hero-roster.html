@@ -1,0 +1,44 @@
+<div class="orders">
+  @for (order of heroOrders; track order.name) {
+    <div class="order">
+      <h3>{{ order.name }}</h3>
+      <ul>
+        @for (hero of order.specializations; track hero.id) {
+          <li>
+            <button
+              type="button"
+              [attr.aria-pressed]="hero === selectedHero()"
+              (click)="selectedHero.set(hero)"
+            >
+              <img
+                [src]="'images/heroes/' + hero.portrait + '.webp'"
+                alt=""
+                width="256"
+                height="256"
+                loading="lazy"
+              />
+              {{ hero.name }}
+            </button>
+          </li>
+        }
+      </ul>
+    </div>
+  }
+</div>
+<div class="detail" aria-live="polite">
+  <img
+    [src]="'images/heroes/' + selectedHero().portrait + '.webp'"
+    [alt]="selectedHero().name"
+    width="256"
+    height="256"
+    loading="lazy"
+  />
+  <div class="description">
+    <h3>{{ selectedHero().name }}</h3>
+    <p class="summary">{{ selectedHero().summary }}</p>
+    <p>
+      <strong>{{ selectedHero().styleName }}:</strong> {{ selectedHero().styleDescription }}
+    </p>
+    <p class="skills">Magias: {{ selectedHero().signatureSkills.join(', ') }}</p>
+  </div>
+</div>
